@@ -136,6 +136,21 @@ export const CREATIVE_CLIENTS = [
 
 export const WEBSITE_PROJECTS = [
   {
+    name: 'Tradenexx · Coach Alex Uy',
+    tag: 'Trading education · Online & live classes',
+    url: 'https://founderalexanderuy.com/webinar/',
+    domain: 'founderalexanderuy.com',
+    image: '/portfolio/sites/tradenexx.webp',
+    need: 'Two paid event pages, an online webinar and a live training, where people register and pay in one go.',
+    built: [
+      'Online webinar landing page',
+      'Live training landing page',
+      'Registration form with GCash payment step',
+      'Reservation countdown to push sign-ups',
+      'Own domain: founderalexanderuy.com',
+    ],
+  },
+  {
     name: 'Paragon Central',
     tag: 'Life & wealth coaching team · Philippines',
     url: 'https://paragoncentral.org',
@@ -161,21 +176,6 @@ export const WEBSITE_PROJECTS = [
       'Sign-up form: name, mobile, location, experience level',
       'Mobile-first layout, light enough for mobile data',
       'Own domain: join8conacademy.com',
-    ],
-  },
-  {
-    name: 'Tradenexx · Coach Alex Uy',
-    tag: 'Trading education · Online & live classes',
-    url: 'https://founderalexanderuy.com/webinar/',
-    domain: 'founderalexanderuy.com',
-    image: '/portfolio/sites/tradenexx.webp',
-    need: 'Two paid event pages, an online webinar and a live training, where people register and pay in one go.',
-    built: [
-      'Online webinar landing page',
-      'Live training landing page',
-      'Registration form with GCash payment step',
-      'Reservation countdown to push sign-ups',
-      'Own domain: founderalexanderuy.com',
     ],
   },
 ]
